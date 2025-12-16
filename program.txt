@@ -1,0 +1,5 @@
+q_invert
+10110
+q_invert 1 -> q_invert 0 R
+q_invert 0 -> q_invert 1 R
+q_invert _ -> HALT _ S
